@@ -1,0 +1,10 @@
+    3  cd Mission1
+    4  ws -l
+    5  ls
+    6  dream.txt
+    7  cat dream.txt
+    8  history
+    9  pws
+   10  pwd
+   11  history
+   12  history | tail -n 10 >commands_log.txt
